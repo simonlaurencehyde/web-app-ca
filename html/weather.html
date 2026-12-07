@@ -1,0 +1,51 @@
+<!doctype html>
+<!--
+ Here I have added the API key for open weather app without using Javascript. 
+ I used ChatGPT to write this code as i did not understand the Javascript way
+ it was asking me to do. I understand in a real life application this would be unacceptable
+ as my API Key is visable in the frontend and not hidden into the backend but my skill level
+ just isnt there yet so I used this one
+ -->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Weather App</title>
+  </head>
+  <body style="font-family: Arial; padding: 20px">
+    <p><a href="template-bootstrap.html">&larr; Back to my portfolio</a></p>
+    <h1>Weather App 🌦</h1>
+
+    <input id="city" placeholder="Enter city (e.g. Dublin)" />
+    <button onclick="getWeather()">Get Weather</button>
+
+    <pre id="output" style="margin-top: 20px"></pre>
+
+    <script>
+             const API_KEY = "3f2f09b53297f236e13db85ddff9eb18";
+
+            async function getWeather() {
+              const city = document.getElementById("city").value;
+
+              const url = `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${API_KEY}&units=metric`;
+
+              try {
+                const response = await fetch(url);
+                const data = await response.json();
+
+                if (data.cod !== 200) {
+                  document.getElementById("output").textContent = "City not found";
+                  return;
+                }
+
+                document.getElementById("output").textContent = `City: ${data.name}
+      Temperature: ${data.main.temp}°C
+      Feels like: ${data.main.feels_like}°C
+      Weather: ${data.weather[0].description}`;
+              } catch (error) {
+                document.getElementById("output").textContent =
+                  "Error fetching weather";
+              }
+            }
+    </script>
+  </body>
+</html>
