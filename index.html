@@ -1,11 +1,479 @@
 <!doctype html>
+
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="refresh" content="0; url=html/template-bootstrap.html" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Simon Hyde | Portfolio</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
   </head>
+
   <body>
-    <p><a href="html/template-bootstrap.html">Go to my portfolio</a></p>
+    <header style="background-color: #0a1120; padding: 16px 0">
+      <nav
+        class="content-wrap navbar navbar-expand-lg d-flex justify-content-between align-items-center"
+      >
+        <a
+          class="navbar-brand fw-bold"
+          href="#"
+          style="color: var(--colour-accent); font-size: 1.4rem"
+        >
+          Simon Hyde
+        </a>
+
+        <ul class="navbar-nav d-flex flex-row gap-3 list-unstyled mb-0">
+          <li class="nav-item">
+            <a class="nav-link" href="#about" style="color: var(--colour-text)"
+              >About</a
+            >
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#skills" style="color: var(--colour-text)"
+              >Skills</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              class="nav-link"
+              href="#project"
+              style="color: var(--colour-text)"
+              >Project</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              class="nav-link"
+              href="#contact"
+              style="color: var(--colour-text)"
+              >Contact</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              class="nav-link"
+              href="#weather"
+              style="color: var(--colour-text)"
+              >Weather</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero" class="text-center content-wrap">
+        <h1 class="display-4 fw-bold mb-3">
+          Hi, I am <span class="accent">Simon Hyde</span>
+        </h1>
+
+        <p
+          class="lead mb-4"
+          style="color: #94a3b8; max-width: 600px; margin: 0 auto 32px"
+        >
+          I am a second year student at IADT studying Business and Digital
+          technology. I am passionate about web development and design but most
+          of all cars, and I am excited to share my projects and skills with you
+          through this portfolio page.
+        </p>
+
+        <a
+          href="#project"
+          class="btn-accent"
+          style="text-decoration: none; display: inline-block"
+        >
+          See My Project
+        </a>
+      </section>
+
+      <section id="about" class="section-padding">
+        <article class="content-wrap d-flex flex-wrap align-items-center gap-4">
+          <h2 class="fw-bold mb-4 w-100">
+            About <span class="accent">Me</span>
+          </h2>
+
+          <!--
+           Here I added in my image to the code, I actully had alot of issues
+           getting this to work for me. I spent the best part of an hour debuggin this 
+           section with ChatGPT. Getting the relative path to work was confusing me 
+           for a loing time but in the end with alot of help from AI I finally 
+           found the issue and got it work properly using the correct path. 
+           -->
+
+          <figure style="flex: 0 0 40%; margin: 0">
+            <img
+              src="images/profile.jpg"
+              class="fluid"
+              alt="Simon Hyde smiling, wearing a blue shirt, standing in front of a wall"
+              style="
+                border-radius: 8px;
+                width: 100%;
+                max-height: 360px;
+                object-fit: cover;
+              "
+            />
+          </figure>
+
+          <section style="flex: 1; min-width: 280px">
+            <h3 class="fw-semibold mb-3" style="color: var(--colour-accent)">
+              Business and Digital Technology Student at IADT | Second year
+            </h3>
+            <p style="color: #94a3b8; line-height: 1.8">
+              I’m currently studying web development, where I’m learning how to
+              build and design websites using modern tools and technologies. I
+              got interested in it because I enjoy working with computers and
+              liked the idea of creating something interactive that people can
+              actually use. Outside of college, I spend time in the gym, buying
+              and selling and working on cars, and love playing golf with
+              friends.
+            </p>
+            <p style="color: #94a3b8; line-height: 1.8; margin-top: 16px">
+              At the moment, I’m working on designing a website for the car
+              dealer I work for, who also owns a luxury car storage facility.
+              It’s a project I’m really proud of because it lets me apply what
+              I’m learning in a real-world setting, from layout and user
+              experience to showcasing high-end vehicles professionally. It’s
+              helping me develop my design and coding skills while building
+              something that has real value for a business.
+            </p>
+          </section>
+        </article>
+      </section>
+      <!--
+        I used semantic tags such as section and article so the code is more organised
+        and easier forbrowsers and screen readers to understand instead of using
+         DIV soup that would only confuse things.
+      -->
+      <section
+        id="skills"
+        class="section-padding"
+        style="background-color: #0a1120"
+      >
+        <article class="content-wrap">
+          <h2 class="fw-bold mb-4">My <span class="accent">Skills</span></h2>
+
+          <ul style="list-style: none; padding: 0; margin: 0">
+            <li class="skill-badge">HTML5</li>
+            <li class="skill-badge">CSS3</li>
+            <li class="skill-badge">Bootstrap 5</li>
+            <li class="skill-badge">Responsive Design</li>
+            <li class="skill-badge">VS Code</li>
+            <li class="skill-badge">Git</li>
+            <li class="skill-badge">Digital Marketing</li>
+            <li class="skill-badge">Data Analysis</li>
+            <li class="skill-badge">Claude Code</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- 
+       I used classes to apply consistent styling across multiple
+        elements and keep my CSS organised.
+        -->
+
+      <section id="project" class="section-padding">
+        <section class="content-wrap">
+          <h2 class="fw-bold mb-4">My <span class="accent">Project</span></h2>
+          <p style="color: #94a3b8; margin-bottom: 32px">
+            My biggest love in life is cars, and I have a project that combines
+            my love for cars with my web development skills.
+          </p>
+
+          <section class="d-flex flex-wrap gap-4">
+            <article class="project-card" style="flex: 1; min-width: 280px">
+              <figure style="margin: 0">
+                <img
+                  src="images/cars.png"
+                  alt="a AI genertated image of what the actual gargae looks like,
+                  shows cars in thier bubbles indside a wharehouse"
+                />
+              </figure>
+
+              <h3 class="fw-bold mb-2">Prestige Motors Website</h3>
+
+              <p style="color: #94a3b8; line-height: 1.7; margin-bottom: 16px">
+                I’m very into cars and work in the automotive field. I’ve been
+                designing a website for a luxury car storage facility that I
+                also work with. Through this project, I’ve been learning how to
+                structure and build a clean, professional site that reflects a
+                premium brand image while showcasing services and facilities
+                effectively. Check out the website I built on Figma by following
+                this
+                <a
+                  href="https://www.figma.com/make/sAlvMH0Q3nGQkRuZQu8rn3/Luxury-Car-Dealership-Website?t=Rp1khGXvxotpk3g5-20&fullscreen=1"
+                  target="_blank"
+                  style="color: #38bdf8; text-decoration: underline"
+                >
+                  link to Prestige Motors </a
+                >.
+              </p>
+
+              <span
+                class="badge me-1"
+                style="
+                  background-color: rgba(204, 255, 0, 0.15);
+                  color: var(--colour-accent);
+                  border: 1px solid var(--colour-accent);
+                "
+                >HTML5</span
+              >
+              <span
+                class="badge me-1"
+                style="
+                  background-color: rgba(204, 255, 0, 0.15);
+                  color: var(--colour-accent);
+                  border: 1px solid var(--colour-accent);
+                "
+                >Bootstrap</span
+              >
+              <span
+                class="badge"
+                style="
+                  background-color: rgba(204, 255, 0, 0.15);
+                  color: var(--colour-accent);
+                  border: 1px solid var(--colour-accent);
+                "
+                >Figma</span
+              >
+            </article>
+
+            <article class="project-card" style="flex: 1; min-width: 280px">
+              <figure style="margin: 0">
+                <img
+                  src="images/golf.jpg"
+                  alt="shows me (Simon Hyde) on the golf course enjoying my self"
+                />
+              </figure>
+
+              <h3 class="fw-bold mb-2">Golf</h3>
+
+              <p style="color: #94a3b8; line-height: 1.7; margin-bottom: 16px">
+                I’m really interested in golf and enjoy playing it regularly as
+                a way to relax and improve my focus and discipline. I like the
+                mix of skill, patience, and strategy the game requires, and I’m
+                always trying to refine my swing and consistency. It’s something
+                I find both challenging and rewarding, especially when I can
+                track my progress over time.
+              </p>
+
+              <span
+                class="badge me-1"
+                style="
+                  background-color: rgba(204, 255, 0, 0.15);
+                  color: var(--colour-accent);
+                  border: 1px solid var(--colour-accent);
+                "
+                >Skill</span
+              >
+              <span
+                class="badge"
+                style="
+                  background-color: rgba(204, 255, 0, 0.15);
+                  color: var(--colour-accent);
+                  border: 1px solid var(--colour-accent);
+                "
+                >Discipline</span
+              >
+              <span
+                class="badge"
+                style="
+                  background-color: rgba(204, 255, 0, 0.15);
+                  color: var(--colour-accent);
+                  border: 1px solid var(--colour-accent);
+                "
+                >Strategy</span
+              >
+            </article>
+          </section>
+        </section>
+      </section>
+
+      <section
+        id="contact"
+        class="section-padding text-center"
+        style="background-color: #0a1120"
+      >
+        <article class="content-wrap">
+          <h2 class="fw-bold mb-3">Get In <span class="accent">Touch</span></h2>
+
+          <p style="color: #94a3b8; max-width: 500px; margin: 0 auto 32px">
+            Feel free to connect with me if you’d like to chat or share ideas
+            about hobbies, interests, or anything you’re working on.
+          </p>
+
+          <a
+            href="mailto:N00256201@iadt.student.ie"
+            class="btn-accent"
+            style="
+              text-decoration: none;
+              display: inline-block;
+              margin-bottom: 16px;
+            "
+          >
+            Email Me
+          </a>
+
+          <p style="margin: 0; font-size: 0.9rem">
+            <a
+              href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=N00256201@iadt.student.ie"
+              target="_blank"
+              rel="noopener noreferrer"
+              style="color: #94a3b8"
+              >or email me in Gmail</a
+            >
+          </p>
+
+          <nav aria-label="Social media links" style="margin-top: 24px">
+            <ul
+              style="
+                list-style: none;
+                padding: 0;
+                margin: 0;
+                display: flex;
+                justify-content: center;
+                gap: 32px;
+              "
+            >
+              <li>
+                <a
+                  href="https://github.com/simonlaurencehyde"
+                  style="color: #94a3b8; text-decoration: none"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  GitHub
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.linkedin.com/in/simon-laurence-hyde/"
+                  style="color: #94a3b8; text-decoration: none"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  LinkedIn
+                </a>
+              </li>
+            </ul>
+          </nav>
+        </article>
+      </section>
+      <section id="weather" class="section-padding">
+        <article class="content-wrap">
+          <h2 class="fw-bold mb-3">Live <span class="accent">Weather</span></h2>
+          <p style="color: #94a3b8; margin-bottom: 24px">
+            Real-time weather from the OpenWeather API. It loads for your
+            location (or Dublin), and you can search any city below.
+          </p>
+
+          <form class="wx-search" id="wx-form" role="search">
+            <label for="wx-city" class="visually-hidden">City</label>
+            <input
+              id="wx-city"
+              type="text"
+              placeholder="Search a city, e.g. London or Paris, FR"
+              autocomplete="off"
+            />
+            <button type="submit">Search</button>
+            <button type="button" class="wx-link-btn" id="wx-locate">
+              Use my location
+            </button>
+          </form>
+
+          <p class="wx-status" id="wx-status" aria-live="polite">
+            Loading weather…
+          </p>
+
+          <article class="wx-card" id="wx-card" hidden>
+            <figure class="wx-scene" id="wx-scene" aria-hidden="true" style="margin: 0"></figure>
+
+            <section>
+              <h3 class="wx-place" id="wx-place"></h3>
+              <p style="color: #94a3b8; margin: 0" id="wx-time"></p>
+              <p class="wx-temp" id="wx-temp" style="margin: 0"></p>
+              <p class="wx-desc" id="wx-desc"></p>
+              <ul class="wx-stats" id="wx-stats"></ul>
+            </section>
+          </article>
+
+          <h3 class="fw-bold mt-4 mb-0" id="wx-fc-title" hidden>5-Day Forecast</h3>
+          <ul class="wx-forecast" id="wx-forecast"></ul>
+        </article>
+      </section>
+
+      <section
+        id="hosting"
+        class="section-padding"
+        style="background-color: #0a1120"
+      >
+        <article class="content-wrap">
+          <h2 class="fw-bold mb-3">
+            How This Site Is <span class="accent">Hosted</span>
+          </h2>
+          <p style="color: #94a3b8; line-height: 1.8; max-width: 760px">
+            This site is hosted on Amazon Web Services (AWS). The files are
+            stored in a private Amazon S3 bucket in the Ireland (eu-west-1)
+            region and delivered worldwide through Amazon CloudFront, which
+            serves the site over secure HTTPS. Visitors can only reach the
+            files through CloudFront, not straight from the bucket. The source
+            code is kept on GitHub:
+            <a
+              href="https://github.com/simonlaurencehyde/web-app-ca"
+              target="_blank"
+              rel="noopener noreferrer"
+              style="color: #38bdf8; text-decoration: underline"
+              >view the code on GitHub</a
+            >.
+          </p>
+          <span
+            class="badge me-1"
+            style="
+              background-color: rgba(204, 255, 0, 0.15);
+              color: var(--colour-accent);
+              border: 1px solid var(--colour-accent);
+            "
+            >AWS S3</span
+          >
+          <span
+            class="badge me-1"
+            style="
+              background-color: rgba(204, 255, 0, 0.15);
+              color: var(--colour-accent);
+              border: 1px solid var(--colour-accent);
+            "
+            >CloudFront</span
+          >
+          <span
+            class="badge"
+            style="
+              background-color: rgba(204, 255, 0, 0.15);
+              color: var(--colour-accent);
+              border: 1px solid var(--colour-accent);
+            "
+            >GitHub</span
+          >
+        </article>
+      </section>
+    </main>
+
+    <footer class="text-center">
+      <p
+        class="content-wrap"
+        style="color: #475569; font-size: 0.875rem; margin: 0 auto"
+      >
+        &copy; 2026 Simon Hyde &middot; Built with Bootstrap 5 &middot; IADT Web
+        Applications in the AI Era
+      </p>
+      <p class="content-wrap" style="font-size: 0.875rem; margin: 8px auto 0">
+        <a href="docs/Reflection.docx" style="color: #94a3b8">
+          Read my reflection (Word document)
+        </a>
+      </p>
+    </footer>
+    <script src="js/weather.js"></script>
   </body>
 </html>

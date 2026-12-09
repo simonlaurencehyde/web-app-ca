@@ -1,0 +1,10 @@
+# Windows / Office junk
+desktop.ini
+Thumbs.db
+~$*
+
+# macOS
+.DS_Store
+
+# Editors
+.vscode/

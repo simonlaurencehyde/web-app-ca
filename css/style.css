@@ -1,0 +1,404 @@
+/*
+ * Simon Hyde | Portfolio - main stylesheet
+ *
+ * For my colour scheme I choose 3 simple colours as advised,
+ * I feel my choice gives my webpage a clean modern look that is eye catching,
+ * I always like a dark theme and used the light blue for contrast that stands out.
+ */
+
+:root {
+   --colour-bg: #0f1929; 
+  --colour-text: #f1f5f9; 
+  --colour-accent: #00d9ff; 
+}
+
+body {
+  background-color: var(--colour-bg);
+  color: var(--colour-text);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.accent {
+  color: var(--colour-accent);
+}
+
+.section-padding {
+  padding-top: 64px;
+  padding-bottom: 64px;
+}
+
+#hero {
+  background-color: rgba(15, 25, 41, 0.85);
+  padding-top: 96px;
+  padding-bottom: 96px;
+  border-bottom: 2px solid var(--colour-accent);
+}
+
+.nav-link:hover {
+  color: var(--colour-accent) !important;
+}
+
+.nav-link:focus {
+  outline: 2px solid var(--colour-accent);
+  outline-offset: 4px;
+}
+
+.skill-badge {
+  display: inline-block;
+  background-color: rgba(0, 0, 0, 0.8);
+  color: var(--colour-accent);
+  border: 1px solid var(--colour-accent);
+  border-radius: 4px;
+  padding: 8px 16px;
+  margin: 4px;
+  font-size: 0.9rem;
+}
+
+.project-card {
+  background-color: #162032;
+  border: 1px solid rgba(0, 217, 255, 0.8);
+  border-radius: 8px;
+  padding: 32px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.project-card img {
+  border-radius: 4px;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  margin-bottom: 16px;
+}
+
+.btn-accent:active {
+  background-color: #a8d400;
+}
+
+.btn-accent {
+  background-color: var(--colour-accent);
+  color: #0f1929;
+  font-weight: 700;
+  border: none;
+  border-radius: 4px;
+  padding: 12px 32px;
+}
+
+.btn-accent:hover {
+  background-color: #b8e600;
+  color: #0f1929;
+}
+
+footer {
+  background-color: #0a1120;
+  border-top: 1px solid rgba(0, 217, 255, 0.8);
+
+  padding-top: 32px;
+  padding-bottom: 32px;
+}
+
+.content-wrap {
+  max-width: 1140px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+/* Live weather section */
+.wx-search {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+.wx-search input {
+  flex: 1;
+  min-width: 200px;
+  background-color: #162032;
+  color: var(--colour-text);
+  border: 1px solid rgba(0, 217, 255, 0.5);
+  border-radius: 4px;
+  padding: 12px 16px;
+}
+.wx-search input:focus {
+  outline: 2px solid var(--colour-accent);
+  outline-offset: 2px;
+}
+.wx-search button,
+.wx-link-btn {
+  background: none;
+  color: var(--colour-accent);
+  border: 1px solid var(--colour-accent);
+  border-radius: 4px;
+  padding: 12px 20px;
+  font-weight: 600;
+}
+.wx-search button:hover,
+.wx-link-btn:hover {
+  background-color: rgba(0, 217, 255, 0.12);
+}
+.wx-status {
+  color: #94a3b8;
+  min-height: 1.5em;
+  margin-bottom: 16px;
+}
+.wx-card {
+  display: grid;
+  grid-template-columns: minmax(240px, 1fr) 1.4fr;
+  gap: 24px;
+  background-color: #162032;
+  border: 1px solid rgba(0, 217, 255, 0.8);
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+@media (max-width: 768px) {
+  .wx-card {
+    grid-template-columns: 1fr;
+  }
+}
+.wx-place {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin: 0;
+}
+.wx-temp {
+  font-size: 3.5rem;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--colour-accent);
+}
+.wx-desc {
+  text-transform: capitalize;
+  color: #94a3b8;
+  margin-bottom: 16px;
+}
+.wx-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.wx-stats li {
+  background-color: rgba(0, 0, 0, 0.3);
+  border-radius: 6px;
+  padding: 10px 12px;
+}
+.wx-stats span {
+  display: block;
+  font-size: 0.8rem;
+  color: #94a3b8;
+}
+.wx-stats strong {
+  font-size: 1.05rem;
+}
+.wx-forecast {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+  margin: 24px 0 0;
+}
+.wx-forecast li {
+  background-color: #162032;
+  border: 1px solid rgba(0, 217, 255, 0.4);
+  border-radius: 8px;
+  padding: 12px;
+  text-align: center;
+}
+.wx-forecast img {
+  width: 56px;
+  height: 56px;
+}
+.wx-forecast .day {
+  font-weight: 700;
+}
+.wx-forecast .range {
+  color: #94a3b8;
+  font-size: 0.9rem;
+}
+
+/* animated weather scene */
+.wx-scene {
+  position: relative;
+  min-height: 240px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: linear-gradient(#3a7bd5, #6fb1fc);
+  transition: background 0.6s;
+}
+.wx-scene.night {
+  background: linear-gradient(#050b1a, #1b2a4a);
+}
+.wx-scene.clouds {
+  background: linear-gradient(#5d7186, #9fb0c2);
+}
+.wx-scene.night.clouds {
+  background: linear-gradient(#0d1424, #2c3a52);
+}
+.wx-scene.rain,
+.wx-scene.drizzle {
+  background: linear-gradient(#2c3e50, #57718b);
+}
+.wx-scene.thunder {
+  background: linear-gradient(#141821, #3a4252);
+}
+.wx-scene.snow {
+  background: linear-gradient(#8fa6bf, #dfe9f3);
+}
+.wx-scene.mist {
+  background: linear-gradient(#7d8a96, #b8c2cc);
+}
+.wx-scene > * {
+  position: absolute;
+}
+.wx-sun {
+  width: 90px;
+  height: 90px;
+  top: 30px;
+  right: 40px;
+  border-radius: 50%;
+  background: #ffd54a;
+  box-shadow: 0 0 40px 10px rgba(255, 213, 74, 0.6);
+}
+.wx-sun::before {
+  content: "";
+  position: absolute;
+  inset: -30px;
+  border-radius: 50%;
+  background: repeating-conic-gradient(
+    rgba(255, 213, 74, 0.55) 0deg 8deg,
+    transparent 8deg 30deg
+  );
+  mask: radial-gradient(circle, transparent 52%, #000 53%);
+  -webkit-mask: radial-gradient(circle, transparent 52%, #000 53%);
+  animation: wx-spin 18s linear infinite;
+}
+.wx-moon {
+  width: 70px;
+  height: 70px;
+  top: 30px;
+  right: 50px;
+  border-radius: 50%;
+  box-shadow: -16px 8px 0 0 #f1f5f9;
+  filter: drop-shadow(0 0 12px rgba(241, 245, 249, 0.5));
+}
+.wx-star {
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: #fff;
+  animation: wx-twinkle 3s ease-in-out infinite;
+}
+.wx-cloud {
+  width: 140px;
+  height: 44px;
+  border-radius: 44px;
+  background: rgba(255, 255, 255, 0.9);
+  animation: wx-drift linear infinite;
+}
+.wx-cloud::before,
+.wx-cloud::after {
+  content: "";
+  position: absolute;
+  background: inherit;
+  border-radius: 50%;
+}
+.wx-cloud::before {
+  width: 60px;
+  height: 60px;
+  top: -30px;
+  left: 22px;
+}
+.wx-cloud::after {
+  width: 44px;
+  height: 44px;
+  top: -20px;
+  left: 70px;
+}
+.wx-scene.rain .wx-cloud,
+.wx-scene.drizzle .wx-cloud,
+.wx-scene.thunder .wx-cloud {
+  background: rgba(90, 100, 115, 0.95);
+}
+.wx-drop {
+  top: -20px;
+  width: 2px;
+  height: 16px;
+  background: linear-gradient(transparent, rgba(200, 225, 255, 0.9));
+  animation: wx-fall linear infinite;
+}
+.wx-flake {
+  top: -10px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #fff;
+  animation: wx-snow linear infinite;
+}
+.wx-flash {
+  inset: 0;
+  background: #fff;
+  opacity: 0;
+  animation: wx-flash 5s infinite;
+}
+.wx-fog {
+  left: -50%;
+  width: 200%;
+  height: 28px;
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.45);
+  filter: blur(6px);
+  animation: wx-fog 14s ease-in-out infinite alternate;
+}
+@keyframes wx-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes wx-twinkle {
+  50% {
+    opacity: 0.2;
+  }
+}
+@keyframes wx-drift {
+  from {
+    transform: translateX(-180px);
+  }
+  to {
+    transform: translateX(700px);
+  }
+}
+@keyframes wx-fall {
+  to {
+    transform: translateY(290px);
+  }
+}
+@keyframes wx-snow {
+  to {
+    transform: translate(30px, 280px);
+  }
+}
+@keyframes wx-flash {
+  0%, 90%, 94%, 100% {
+    opacity: 0;
+  }
+  92%, 96% {
+    opacity: 0.7;
+  }
+}
+@keyframes wx-fog {
+  to {
+    transform: translateX(25%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .wx-scene *,
+  .wx-scene *::before {
+    animation: none !important;
+  }
+}
