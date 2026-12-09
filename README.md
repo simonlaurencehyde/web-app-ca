@@ -45,6 +45,8 @@ web-app-ca/
 │   └── golf.jpg
 ├── docs/
 │   └── Reflection.docx # Final assessment reflection
+├── aws/
+│   └── bucket-policy.json # S3 bucket policy (reference copy, not part of the website)
 ├── .gitignore
 └── README.md
 ```
@@ -67,7 +69,8 @@ The site is hosted on **Amazon Web Services**:
 
 - Files are stored in a **private Amazon S3 bucket** in the Ireland (eu-west-1) region.
 - **Amazon CloudFront** delivers the site worldwide over HTTPS and is the only way to reach the files (Origin Access Control).
-- To publish changes, upload the changed files to the S3 bucket, keeping the same folder structure, then create a CloudFront invalidation so visitors get the new version.
+- The bucket policy in [`aws/bucket-policy.json`](aws/bucket-policy.json) lets only this site's CloudFront distribution **read** files from the bucket. It cannot upload, change or delete them, and S3 Block Public Access is turned on, so nobody can open the bucket directly.
+- To publish changes, upload the changed website files (`index.html`, `css/`, `js/`, `images/`, `docs/`) to the S3 bucket, keeping the same folder structure, then create a CloudFront invalidation so visitors get the new version. The `aws/` folder, `README.md` and `.gitignore` are not uploaded.
 
 ## Known Limitations
 
